@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- Required Meta Tags -->
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=5" />
+  <meta name="theme-color" content="#1a2a4a" />
+
+  <!-- Primary Meta Tags -->
+  <title>Robel Zerihun | Full-Stack Developer Portfolio</title>
+  <meta name="title" content="Robel Zerihun | Full-Stack Developer Portfolio" />
+  <meta name="description"
+    content="Professional portfolio showcasing my work as a full-stack developer specializing in React, Node.js, and modern web technologies" />
+  <meta name="keywords" content="portfolio, developer, fullstack, react, material-ui, web development, Robel Zerihun" />
+  <meta name="author" content="Robel Zerihun" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Favicon Configuration -->
+  <link rel="icon" href="%PUBLIC_URL%/robel_logo.png" />
+  <link rel="icon" href="%PUBLIC_URL%/robel_logo.png" type="image/png" sizes="192x192" />
+  <link rel="apple-touch-icon" href="%PUBLIC_URL%/robel_logo.png" />
+  <link rel="mask-icon" href="%PUBLIC_URL%/safari-pinned-tab.svg" color="#1a2a4a" />
+
+  <!-- Open Graph / Facebook / Twitter Meta Tags -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://robelzerihun.dev/" />
+  <meta property="og:title" content="Robel Zerihun | Full-Stack Developer Portfolio" />
+  <meta property="og:description" content="Professional portfolio showcasing my work as a full-stack developer" />
+  <meta property="og:image" content="%PUBLIC_URL%/Robel1.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://robelzerihun.dev/" />
+  <meta name="twitter:title" content="Robel Zerihun | Full-Stack Developer Portfolio" />
+  <meta name="twitter:description" content="Professional portfolio showcasing my work as a full-stack developer" />
+  <meta name="twitter:image" content="%PUBLIC_URL%/Robel1.jpg" />
+
+  <!-- PWA Configuration -->
+  <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+  <meta name="apple-mobile-web-app-title" content="Robel's Portfolio" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="msapplication-TileColor" content="#1a2a4a" />
+
+  <!-- Font Preloading -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Poppins:wght@500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Preload Critical Assets -->
+  <link rel="preload" href="%PUBLIC_URL%/robel_logo.png" as="image" />
+</head>
+
+<body>
+  <!-- Enhanced NoScript Content -->
+  <noscript>
+    <div
+      style="position: fixed; top: 0; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; justify-content: center; align-items: center; background: #1a2a4a; color: white; font-family: Arial, sans-serif; z-index: 9999; padding: 2rem; text-align: center;">
+      <h1 style="font-size: 2rem; margin-bottom: 1rem;">JavaScript is Disabled</h1>
+      <p style="font-size: 1.2rem; max-width: 600px; margin-bottom: 2rem;">
+        My portfolio requires JavaScript to function properly. Please enable JavaScript in your browser settings to view
+        the content.
+      </p>
+      <a href="https://www.enable-javascript.com/" style="color: #4fc3f7; text-decoration: underline;" target="_blank"
+        rel="noopener">
+        Learn how to enable JavaScript
+      </a>
+    </div>
+  </noscript>
+
+  <div id="root"></div>
+
+  <!-- Smooth Scroll Polyfill -->
+  <script src="https://unpkg.com/smoothscroll-polyfill@0.4.4/dist/smoothscroll.min.js"></script>
+  <script>
+    if (!('scrollBehavior' in document.documentElement.style)) {
+      smoothscroll.polyfill();
+    }
+
+    // Initialize theme from localStorage if needed
+    if (localStorage.getItem('theme') === 'dark' ||
+      (!localStorage.getItem('theme') && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+      document.documentElement.setAttribute('data-theme', 'dark');
+    }
+  </script>
+
+  <!-- Optional Google Analytics -->
+  <!--
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+  -->
+</body>
+
+</html>
